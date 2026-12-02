@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#48121F">
+  <title>SLOW · 잠깐의 여유</title>
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <p class="wordmark">SLOW</p>
+      <span class="header-description">나를 위한 잠깐</span>
+    </header>
+    <main class="app-layout">
+      <section class="scene" aria-labelledby="scene-title">
+        <h1 id="scene-title">잠깐,<br><span>천천히.</span></h1>
+        <div class="hero-visual">
+          <img class="cup" id="cup" src="assets/cup.png" alt="따뜻한 커피가 담긴 산호색 무광 컵" width="900" height="900">
+          <div class="asset-error" id="asset-error" hidden>
+            이미지를 불러오지 못했어요.
+            <button type="button" id="retry-image">다시 불러오기</button>
+          </div>
+        </div>
+        <p class="scene-description">가볍게 숨을 고르고<br>다시 시작할 준비를 해요.</p>
+      </section>
+      <section class="timer-panel" aria-labelledby="timer-heading">
+        <div class="panel-heading"><h2 id="timer-heading">쉬는 시간</h2><p>얼마나 쉬어볼까요?</p></div>
+        <div class="duration-controls" role="group" aria-label="쉬는 시간 선택">
+          <button type="button" class="duration-button" data-minutes="5" aria-pressed="true">5분</button>
+          <button type="button" class="duration-button" data-minutes="10" aria-pressed="false">10분</button>
+          <button type="button" class="duration-button" data-minutes="15" aria-pressed="false">15분</button>
+        </div>
+        <div class="clock-wrap">
+          <div class="clock" id="clock" role="progressbar" aria-label="휴식 진행률" aria-valuemin="0" aria-valuemax="300" aria-valuenow="0">
+            <div class="clock-inner"><span class="time" id="time" aria-label="남은 시간 5분">05:00</span><span class="clock-caption" id="clock-caption">나에게 집중하는 시간</span></div>
+          </div>
+        </div>
+        <p class="status" id="status" role="status" aria-live="polite">편한 자세로 시작해요.</p>
+        <button type="button" class="primary-button" id="toggle-timer">쉬기 시작</button>
+        <button type="button" class="reset-button" id="reset-timer" disabled>처음부터</button>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
