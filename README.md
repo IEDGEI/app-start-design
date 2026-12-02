@@ -1,4 +1,4 @@
-# Pulp App Starter
+# App Start Design
 
 앱의 기능과 아이콘에 맞춰 디자인하는 프롬프트와, 바로 실행할 수 있는 휴식 타이머 예제입니다.
 
